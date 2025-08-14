@@ -1,0 +1,11 @@
+Source: cedra-cli
+Maintainer: Cedra <hello@cedra.network>
+Build-Depends: debhelper (>= 8.0.0)
+Standards-Version: 3.9.3
+Section: utils
+
+Package: cedra-cli
+Priority: extra
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description:The Cedra command line interface (CLI) is a tool to help you compile and test Move contracts. It can also help you quickly play with Cedra features on-chain.
